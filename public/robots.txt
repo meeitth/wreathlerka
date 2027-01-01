@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://meeitth.github.io/wreathlerka/sitemap.xml
